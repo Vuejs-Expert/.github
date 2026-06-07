@@ -31,9 +31,9 @@ Aqui você encontra os **projetos práticos, MVPs e materiais de apoio** do curs
 
 <div align="center">
 
-| 🎓 Alunos | ⏱️ Conteúdo | 📦 Módulos | ⭐ Avaliação |
-|:---------:|:-----------:|:----------:|:-----------:|
-| 3.000+ | 60h+ | 10+ | 4.9 / 5 |
+| 🎓 Alunos(curso + youtube) | ⏱️ Conteúdo | 📦 Módulos | ⭐ Avaliação |
+|:---------------------------:|:-----------:|:----------:|:-----------:|
+| 3.000+ | 70h+ | 10+ | 4.9 / 5 |
 
 </div>
 
