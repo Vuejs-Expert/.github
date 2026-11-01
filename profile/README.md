@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://cursovuejs.com.br/__og-image__/static/og.png" alt="Vue.js Expert" width="100%" style="border-radius: 12px;" />
-
 <br />
 <br />
 
